@@ -243,7 +243,7 @@ a:active {
   height: auto;
 }
 
-.footerContainer .contactDetails > p {
+.footerContainer .contactDetails>p {
   max-width: 340px;
   margin: 0 0 18px;
   color: rgb(255 255 255 / 86%);
@@ -356,8 +356,7 @@ a:active {
   font-size: 0.76rem;
 }
 
-.site-content > :is(
-  .homepage,
+.site-content> :is(.homepage,
   .productpage,
   .blogpage,
   .petspage,
@@ -373,16 +372,14 @@ a:active {
   .help-page,
   .contactpage,
   .createAccount,
-  .loginpage
-) {
+  .loginpage) {
   position: relative;
   top: auto;
   width: min(1220px, calc(100% - 48px));
   margin: clamp(26px, 4vw, 48px) auto clamp(56px, 7vw, 88px);
 }
 
-.site-content :is(
-  .blogpageContainer,
+.site-content :is(.blogpageContainer,
   .notificationpageContainer,
   .detailsPageContainer,
   .profile-container,
@@ -392,8 +389,7 @@ a:active {
   .privacy-container,
   .help-page-container,
   .contactpage-container,
-  .createAccountContainer
-) {
+  .createAccountContainer) {
   width: 100%;
   max-width: 100%;
   margin-right: auto;
@@ -450,8 +446,8 @@ a:active {
   text-decoration: none;
 }
 
-.site-content .tabCard > img,
-.site-content .BlogContentCard > img,
+.site-content .tabCard>img,
+.site-content .BlogContentCard>img,
 .site-content .templatecardImage img {
   width: 100%;
   aspect-ratio: 1.18;
@@ -459,7 +455,7 @@ a:active {
   object-fit: cover;
 }
 
-.site-content .tabCard > p {
+.site-content .tabCard>p {
   margin: 13px 2px 6px;
   color: var(--ui-ink);
   font-weight: 700;
@@ -956,7 +952,7 @@ a:active {
   padding: 0;
 }
 
-.site-content .petDetailsContent > :is(.detailsSection, .detailsSection1) {
+.site-content .petDetailsContent> :is(.detailsSection, .detailsSection1) {
   min-width: 0;
 }
 
@@ -1356,7 +1352,7 @@ body.login-modal-open {
   line-height: 1.4;
 }
 
-.login-modal__form > button {
+.login-modal__form>button {
   min-height: 50px;
   width: 100%;
   display: flex;
@@ -1372,7 +1368,7 @@ body.login-modal-open {
   font-weight: 700;
 }
 
-.login-modal__form > button:hover {
+.login-modal__form>button:hover {
   background: #65462f;
 }
 
@@ -1408,8 +1404,8 @@ body.login-modal-open {
   gap: 20px;
 }
 
-.petCatalogHead > div > span,
-.selected-shop__product-info > span {
+.petCatalogHead>div>span,
+.selected-shop__product-info>span {
   color: var(--ui-accent-dark);
   font-size: 0.78rem;
   font-weight: 800;
@@ -1548,7 +1544,7 @@ body.login-modal-open {
 .petCatalogImage img,
 .product-catalog__image img,
 .selected-shop__product-image img,
-.shop-directory__card > img {
+.shop-directory__card>img {
   display: block;
   width: 100%;
   height: 100%;
@@ -1565,9 +1561,9 @@ body.login-modal-open {
   padding: 18px;
 }
 
-.petCatalogImage > span,
-.product-catalog__image > span,
-.selected-shop__product-image > span {
+.petCatalogImage>span,
+.product-catalog__image>span,
+.selected-shop__product-image>span {
   position: absolute;
   right: 14px;
   bottom: 14px;
@@ -1595,7 +1591,7 @@ body.login-modal-open {
   font-size: 1.15rem;
 }
 
-.petCatalogName > span,
+.petCatalogName>span,
 .product-catalog__info strong,
 .selected-shop__product-info strong {
   color: var(--ui-accent-dark);
@@ -1603,7 +1599,7 @@ body.login-modal-open {
   white-space: nowrap;
 }
 
-.petCatalogInfo > p,
+.petCatalogInfo>p,
 .selected-shop__product-info p {
   margin: 6px 0 14px;
   color: var(--ui-muted);
@@ -1658,8 +1654,8 @@ body.login-modal-open {
   line-height: 1.08;
 }
 
-.product-catalog__intro > p,
-.shop-directory__intro > p {
+.product-catalog__intro>p,
+.shop-directory__intro>p {
   max-width: 620px;
   margin: 0;
   color: var(--ui-muted);
@@ -1685,7 +1681,7 @@ body.login-modal-open {
   margin-bottom: 22px;
 }
 
-.product-catalog__toolbar > p {
+.product-catalog__toolbar>p {
   margin: 0;
   color: var(--ui-muted);
 }
@@ -1738,7 +1734,7 @@ body.login-modal-open {
   color: var(--ui-muted);
 }
 
-.product-catalog__collections > a,
+.product-catalog__collections>a,
 .shop-directory__link {
   display: inline-flex;
   flex: 0 0 auto;
@@ -1753,7 +1749,7 @@ body.login-modal-open {
   margin-top: 42px;
 }
 
-.shop-directory__card > img {
+.shop-directory__card>img {
   height: 240px;
   background: #f3ece5;
 }
@@ -1935,7 +1931,7 @@ body.login-modal-open {
   background: #efe5dc;
 }
 
-.selected-shop__hero > img {
+.selected-shop__hero>img {
   width: 100%;
   height: 100%;
   min-height: 350px;
@@ -1984,7 +1980,7 @@ body.login-modal-open {
   letter-spacing: -0.04em;
 }
 
-.selected-shop__details-copy > p {
+.selected-shop__details-copy>p {
   max-width: 650px;
   margin: 0;
   color: var(--ui-muted);
@@ -2045,7 +2041,7 @@ body.login-modal-open {
   height: 250px;
 }
 
-.selected-shop__product-info > span {
+.selected-shop__product-info>span {
   font-size: 0.72rem;
 }
 
@@ -2083,6 +2079,7 @@ body.login-modal-open {
 }
 
 @media (max-width: 900px) {
+
   .petCatalogSort,
   .product-catalog__tabs,
   .site-content .heroTabs {
@@ -2091,7 +2088,7 @@ body.login-modal-open {
     -webkit-overflow-scrolling: touch;
     overscroll-behavior-x: contain;
   }
-  
+
   .petCatalogSort::-webkit-scrollbar,
   .product-catalog__tabs::-webkit-scrollbar,
   .site-content .heroTabs::-webkit-scrollbar {
@@ -2124,7 +2121,7 @@ body.login-modal-open {
   }
 
   .selected-shop__hero,
-  .selected-shop__hero > img {
+  .selected-shop__hero>img {
     min-height: 300px;
   }
 
@@ -2147,6 +2144,7 @@ body.login-modal-open {
 }
 
 @media (max-width: 640px) {
+
   .petCatalog,
   .product-catalog,
   .shop-directory,
@@ -2216,7 +2214,7 @@ body.login-modal-open {
     flex: 0 0 auto;
   }
 
-  .product-catalog__collections > a {
+  .product-catalog__collections>a {
     flex: initial;
   }
 
@@ -2225,15 +2223,15 @@ body.login-modal-open {
   }
 
   .selected-shop__hero,
-  .selected-shop__hero > img {
+  .selected-shop__hero>img {
     min-height: 0;
   }
 
-  .selected-shop__hero > img {
+  .selected-shop__hero>img {
     height: 230px;
   }
 
-  .shop-directory__card > img {
+  .shop-directory__card>img {
     height: 230px;
   }
 
@@ -2349,8 +2347,7 @@ body.login-modal-open {
     top: 72px;
   }
 
-  .site-content > :is(
-    .homepage,
+  .site-content> :is(.homepage,
     .productpage,
     .blogpage,
     .petspage,
@@ -2366,8 +2363,7 @@ body.login-modal-open {
     .help-page,
     .contactpage,
     .createAccount,
-    .loginpage
-  ) {
+    .loginpage) {
     width: calc(100% - 32px);
     margin-top: 24px;
     margin-bottom: 48px;
@@ -2484,9 +2480,18 @@ body.login-modal-open {
     flex-direction: column;
   }
 
-  .site-content .petDetails .detailsSectionContent {
+
+  .site-content .petDetails .detailsSection .detailsSectionContent {
     display: flex;
     flex-direction: column-reverse;
+  }
+
+  .site-content .petDetails .detailsSection1 .detailsSectionContent {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 12px;
+    margin: 12px 0;
   }
 
   .site-content .petDetails .detailsImgSection {
@@ -2523,8 +2528,7 @@ body.login-modal-open {
   }
 }
 
-#site-content :is(
-  .blogpageContainer,
+#site-content :is(.blogpageContainer,
   .notificationpageContainer,
   .detailsPageContainer,
   .profile-container,
@@ -2535,8 +2539,7 @@ body.login-modal-open {
   .help-page-container,
   .contactpage-container,
   .createAccountContainer,
-  .petDetailsContainer
-) {
+  .petDetailsContainer) {
   width: 100%;
   max-width: 100%;
 }
@@ -2787,8 +2790,8 @@ body.login-modal-open {
   text-decoration: none;
 }
 
-#site-content .productpage .heroTabsCard .tabCard > img,
-#site-content .petspageContainer .heroTabsCard .tabCard > img {
+#site-content .productpage .heroTabsCard .tabCard>img,
+#site-content .petspageContainer .heroTabsCard .tabCard>img {
   display: block;
   width: 100%;
   max-width: none;
@@ -2858,7 +2861,7 @@ body.login-modal-open {
   content: "";
 }
 
-#site-content .productpage-section-3 .petFoodImg > img {
+#site-content .productpage-section-3 .petFoodImg>img {
   display: block;
   width: 100%;
   height: 100%;
@@ -3083,7 +3086,7 @@ body.login-modal-open {
   gap: 18px;
 }
 
-#site-content .shoppage .templateCardsContent > .tabCard {
+#site-content .shoppage .templateCardsContent>.tabCard {
   display: flex;
   width: 100%;
   max-width: none;
@@ -3110,7 +3113,7 @@ body.login-modal-open {
   object-fit: cover;
 }
 
-#site-content .shoppage .templateCardsContent > .tabCard > p {
+#site-content .shoppage .templateCardsContent>.tabCard>p {
   margin: 13px 3px 4px;
   color: var(--ui-ink);
   font-size: 0.98rem;
@@ -3163,6 +3166,7 @@ body.login-modal-open {
 }
 
 @media (max-width: 640px) {
+
   #site-content .productpage .heroTabsContainer,
   #site-content .petspageContainer .heroTabsContainer {
     align-items: flex-start;
@@ -3181,7 +3185,7 @@ body.login-modal-open {
   }
 
   #site-content .productpage-section-3 .petFoodImg,
-  #site-content .productpage-section-3 .petFoodImg > img {
+  #site-content .productpage-section-3 .petFoodImg>img {
     min-height: 190px;
   }
 
@@ -3216,7 +3220,7 @@ body.login-modal-open {
     gap: 12px;
   }
 
-  #site-content .shoppage .templateCardsContent > .tabCard {
+  #site-content .shoppage .templateCardsContent>.tabCard {
     padding: 8px;
   }
 
@@ -3229,7 +3233,7 @@ body.login-modal-open {
   margin-bottom: 28px;
 }
 
-#site-content .shopDirectoryIntro > span {
+#site-content .shopDirectoryIntro>span {
   color: var(--ui-accent-dark);
   font-size: 0.76rem;
   font-weight: 700;
@@ -3278,7 +3282,7 @@ body.login-modal-open {
   background: transparent;
 }
 
-#site-content .shopDirectoryToolbar > p {
+#site-content .shopDirectoryToolbar>p {
   margin: 0;
   color: var(--ui-muted);
   font-size: 0.86rem;
@@ -3307,7 +3311,7 @@ body.login-modal-open {
   box-shadow: var(--ui-shadow);
 }
 
-#site-content .shopDirectoryCard > img {
+#site-content .shopDirectoryCard>img {
   display: block;
   width: 100%;
   aspect-ratio: 1.45;
@@ -3338,7 +3342,7 @@ body.login-modal-open {
   color: var(--ui-accent);
 }
 
-#site-content .shopDirectoryCardInfo > span {
+#site-content .shopDirectoryCardInfo>span {
   color: var(--ui-accent-dark);
   font-size: 0.86rem;
   font-weight: 700;
@@ -3353,6 +3357,7 @@ body.login-modal-open {
 }
 
 @media (max-width: 900px) {
+
   #site-content .productpage .heroTabsCard .tabCards,
   #site-content .petspageContainer .heroTabsCard .tabCards {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -3383,6 +3388,7 @@ body.login-modal-open {
 }
 
 @media (max-width: 640px) {
+
   #site-content .productpage .heroTabsCard .tabCards,
   #site-content .petspageContainer .heroTabsCard .tabCards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -3507,7 +3513,7 @@ body.login-modal-open {
 }
 
 #site-content .profileEyebrow,
-#site-content .profileBrowseCard > div > span {
+#site-content .profileBrowseCard>div>span {
   color: var(--ui-accent-dark);
   font-size: 0.75rem;
   font-weight: 700;
@@ -3532,7 +3538,7 @@ body.login-modal-open {
 }
 
 #site-content .profileSignOut,
-#site-content .profileBrowseCard > a {
+#site-content .profileBrowseCard>a {
   display: inline-flex;
   min-height: 44px;
   align-items: center;
@@ -3680,7 +3686,7 @@ body.login-modal-open {
   font-size: clamp(1.25rem, 3vw, 1.7rem);
 }
 
-#site-content .profileBrowseCard > a {
+#site-content .profileBrowseCard>a {
   border-color: var(--ui-accent);
   background: var(--ui-accent);
   color: #fff;
@@ -3769,7 +3775,7 @@ body.login-modal-open {
   font-size: 1.35rem;
 }
 
-#site-content .orderHistoryHead > div:nth-child(2) > span {
+#site-content .orderHistoryHead>div:nth-child(2)>span {
   color: var(--ui-accent-dark);
   font-size: 0.75rem;
   font-weight: 700;
@@ -3823,7 +3829,7 @@ body.login-modal-open {
   background: #fcfaf8;
 }
 
-#site-content .orderHistoryCardHead > div {
+#site-content .orderHistoryCardHead>div {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -3918,7 +3924,7 @@ body.login-modal-open {
   margin-bottom: 4px;
 }
 
-#site-content .helpPageHead > span {
+#site-content .helpPageHead>span {
   color: var(--ui-accent-dark);
   font-size: 0.75rem;
   font-weight: 700;
@@ -3986,7 +3992,7 @@ body.login-modal-open {
   line-height: 1.5;
 }
 
-#site-content .helpContactCard > a {
+#site-content .helpContactCard>a {
   display: inline-flex;
   min-height: 42px;
   align-items: center;
@@ -4042,7 +4048,7 @@ body.login-modal-open {
     flex-wrap: wrap;
   }
 
-  #site-content .helpContactCard > a {
+  #site-content .helpContactCard>a {
     margin-left: 64px;
   }
 }
