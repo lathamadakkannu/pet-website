@@ -5232,7 +5232,7 @@ body.menu-open::after {
 .order-tracking {
   position: relative;
   top: 18vh;
-  font-family: "Caveat Brush", cursive;
+  font-family: inherit;
 
   .order-tracking-container {
     width: 85%;
@@ -5570,7 +5570,7 @@ body.menu-open::after {
 .help-page {
   position: relative;
   top: 18vh;
-  font-family: "Caveat Brush", cursive;
+  font-family: inherit;
   .help-page-container {
     width: 85%;
     margin: 0 auto;

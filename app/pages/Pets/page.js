@@ -29,7 +29,15 @@ function PetsPage() {
     window.scrollTo({ top: 0, left: 0, behavior: "auto" });
   }, []);
 
-  const selectCategory = (categoryId) => {
+  const selectCategory = (categoryId, event) => {
+    const chip = event?.currentTarget;
+    const row = chip?.parentElement;
+    if (chip && row && row.scrollWidth > row.clientWidth) {
+      row.scrollTo({
+        left: chip.offsetLeft - (row.clientWidth - chip.offsetWidth) / 2,
+        behavior: "smooth",
+      });
+    }
     setActiveCategory(categoryId);
     window.requestAnimationFrame(() => {
       catalogRef.current?.scrollIntoView({
@@ -58,7 +66,7 @@ function PetsPage() {
                   activeCategory === category.id ? "isActive" : ""
                 }`}
                 aria-pressed={activeCategory === category.id}
-                onClick={() => selectCategory(category.id)}
+                onClick={(event) => selectCategory(category.id, event)}
               >
                 <span className="category">
                   <img src={category.image} alt="" />

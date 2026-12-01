@@ -2,29 +2,8 @@ import React from "react";
 import Link from "next/link";
 import { FiArrowLeft, FiArrowRight, FiPackage } from "react-icons/fi";
 import formatINR from "../../../lib/formatINR";
+import orders from "../../../data/orders";
 
-const orders = [
-  {
-    id: "TM-2048",
-    title: "Playtime Essentials",
-    description: "Toys and everyday favorites for playtime.",
-    placed: "November 18, 2026",
-    status: "Delivered",
-    statusClass: "delivered",
-    price: 2400,
-    image: "/image/tap-2.png",
-  },
-  {
-    id: "TM-2047",
-    title: "The Daily Bowl",
-    description: "A sturdy bowl for your pet’s daily meals.",
-    placed: "November 14, 2026",
-    status: "In transit",
-    statusClass: "inTransit",
-    price: 1800,
-    image: "/image/tap-3.png",
-  },
-];
 
 function OrderHistoryPage() {
   return (
@@ -69,7 +48,7 @@ function OrderHistoryPage() {
             </div>
 
             <div className="orderHistoryActions">
-              <Link href="/pages/Profile/OrderHistory/TrackOrder">
+              <Link href={`/pages/Profile/OrderHistory/TrackOrder?order=${order.id}`}>
                 Track order <FiArrowRight aria-hidden="true" />
               </Link>
             </div>
